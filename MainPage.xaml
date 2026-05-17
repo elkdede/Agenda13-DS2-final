@@ -1,0 +1,54 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppHotel.MainPage"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label 
+                Text="App Hotel"
+                FontSize="30"
+                HorizontalOptions="Center"
+                TextColor="DarkBlue"/>
+
+            <Label
+                Text="Nome do hóspede"/>
+
+            <Entry
+                Placeholder="Digite seu nome"/>
+
+            <Label
+                Text="Quantidade de hóspedes"/>
+
+            <Stepper
+                Minimum="1"
+                Maximum="10"
+                Increment="1"/>
+
+            <Label
+                Text="Data da reserva"/>
+
+            <DatePicker
+                Format="dd/MM/yyyy"/>
+
+            <Label
+                Text="Tipo de quarto"/>
+
+            <Picker Title="Escolha">
+                <Picker.Items>
+                    <x:String>Simples</x:String>
+                    <x:String>Luxo</x:String>
+                    <x:String>Premium</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Button
+                Text="Reservar"
+                BackgroundColor="DarkBlue"
+                TextColor="White"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
